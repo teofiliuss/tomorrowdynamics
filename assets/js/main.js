@@ -33,3 +33,17 @@ document.addEventListener("DOMContentLoaded",function(){
 window.googleTranslateElementInit=function(){new google.translate.TranslateElement({pageLanguage:"en",autoDisplay:false},"google_translate_element");setTimeout(label,1500);};
 var s=document.createElement("script");s.src="https://translate.google.com/translate_a/element.js?cb=googleTranslateElementInit";s.async=true;document.head.appendChild(s);
 })();
+
+/* Design-study lightbox */
+(function(){
+ var lb=document.getElementById("lightbox");if(!lb)return;
+ var img=lb.querySelector(".lightbox-img"),cap=lb.querySelector(".lightbox-cap"),btn=lb.querySelector(".lightbox-close"),last=null;
+ function open(b){last=b;var t=b.querySelector("img");img.src=b.getAttribute("data-full");img.alt=t?t.alt:"";
+  var fc=b.parentNode.querySelector("figcaption");cap.innerHTML=fc?fc.innerHTML:(b.getAttribute("data-caption")||"");
+  lb.hidden=false;document.body.classList.add("lb-open");btn.focus();}
+ function close(){if(lb.hidden)return;lb.hidden=true;document.body.classList.remove("lb-open");img.removeAttribute("src");if(last)last.focus();}
+ document.querySelectorAll(".design-open").forEach(function(b){b.addEventListener("click",function(){open(b);});});
+ btn.addEventListener("click",close);
+ lb.addEventListener("click",function(e){if(e.target===lb||e.target.classList.contains("lightbox-fig"))close();});
+ document.addEventListener("keydown",function(e){if(lb.hidden)return;if(e.key==="Escape"){close();}else if(e.key==="Tab"){e.preventDefault();btn.focus();}});
+})();
