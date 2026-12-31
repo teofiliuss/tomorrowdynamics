@@ -201,3 +201,16 @@ footer.site{margin-top:40px;border-top:1px solid var(--line);background:rgba(3,6
 .lightbox-close:hover,.lightbox-close:focus-visible{border-color:var(--gold);color:#fff;outline:none}
 body.lb-open{overflow:hidden}
 @media (max-width:560px){.lightbox{padding:64px 10px 16px}.lightbox-cap{font-size:.82rem;border-radius:14px}.lightbox-img{max-height:calc(100vh - 190px)}.lightbox-close{top:10px;right:10px}}
+
+/* Navigation for the additional VISION AIgent page */
+header.site .topbar:has(.va-nav){width:min(1400px,100% - 40px)}
+nav.main:has(.va-nav){gap:1px}
+nav.main:has(.va-nav) a{padding:8px 9px;letter-spacing:.025em;white-space:nowrap}
+nav.main a.va-nav,nav.mobile a.va-nav{color:var(--gold2)}
+nav.main a.va-nav[aria-current="page"]{background:rgba(242,199,107,.10)}
+nav.main a.va-nav:not(.cta){text-transform:none}
+@media(min-width:1001px) and (max-width:1230px){
+ header.site .topbar:has(.va-nav) nav.main{display:none}
+ header.site .topbar:has(.va-nav) .menu-btn{display:flex}
+}
+@media(max-width:560px){header.site .topbar:has(.va-nav){width:calc(100% - 28px)}}

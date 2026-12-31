@@ -73,3 +73,13 @@
  .vac .btn{transition:none}
  .vac .btn:hover{transform:none}
 }
+
+/* Links from the homepage advertisement to the product page */
+aside.vac.vac-linked{cursor:pointer;transition:border-color .2s,box-shadow .2s}
+aside.vac.vac-linked:hover{border-color:var(--gold)}
+.vac-face-link{position:absolute;inset:0;display:block}
+.vac .vac-title-link{color:inherit;text-decoration:none}
+.vac .vac-title-link:hover{text-decoration:underline;text-underline-offset:6px}
+.vac .vac-actions{display:grid;grid-template-columns:minmax(0,.8fr) minmax(0,1.2fr);gap:10px}
+.vac .vac-actions .btn{width:100%;text-align:center;line-height:1.35;padding:12px 12px}
+@media(max-width:420px){.vac .vac-actions{grid-template-columns:1fr}}

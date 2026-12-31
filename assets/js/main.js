@@ -7,6 +7,10 @@ function clearCookie(){document.cookie="googtrans=;expires=Thu, 01 Jan 1970 00:0
 function label(){var cur=current();var l=LANGS.filter(function(x){return x[0]===cur;})[0];var el=document.querySelector(".lang-cur");if(el)el.textContent=l?l[2]:cur.toUpperCase();
  document.querySelectorAll(".lang-menu button[data-code]").forEach(function(b){b.setAttribute("aria-current",b.getAttribute("data-code")===cur?"true":"false");});}
 function choose(code){
+ if(window.VA_BG&&(code==="bg"||current()==="bg")){
+  if(code==="en")clearCookie();else setCookie("/en/"+code);
+  location.reload();return;
+ }
  if(code==="en"){clearCookie();location.reload();return;}
  var sel=document.querySelector(".goog-te-combo");
  if(sel){sel.value=code;sel.dispatchEvent(new Event("change"));setTimeout(label,800);}
@@ -31,7 +35,18 @@ document.addEventListener("DOMContentLoaded",function(){
   mn.addEventListener("click",function(e){if(e.target.tagName==="A"){mn.classList.remove("open");mb.setAttribute("aria-expanded","false");}});}
 });
 window.googleTranslateElementInit=function(){new google.translate.TranslateElement({pageLanguage:"en",autoDisplay:false},"google_translate_element");setTimeout(label,1500);};
+if(window.VA_BG&&current()==="bg"){
+ document.documentElement.lang="bg";
+ document.querySelectorAll("[data-va]").forEach(function(el){var v=window.VA_BG[el.getAttribute("data-va")];if(v!==undefined)el.textContent=v;});
+ document.querySelectorAll("[data-va-alt]").forEach(function(el){var v=window.VA_BG[el.getAttribute("data-va-alt")];if(v!==undefined)el.alt=v;});
+ document.querySelectorAll("header.site,footer.site").forEach(function(area){
+  var shared={"Vision":"Визия","Projects":"Проекти","Risk & Reward":"Риск и печалба","Discussion":"Дискусия","Partnership":"Партньорство","Partnership & Investment":"Партньорство и инвестиции","Concepts and research in development. Nothing on this site is an offer of securities.":"Концепции и изследвания в процес на разработка. Нищо на този сайт не е предлагане на ценни книжа.","Back to home →":"Обратно към началото →"};
+  area.querySelectorAll("a:not(.brand),footer span:not(.notranslate),.foot>span:not(.notranslate)").forEach(function(el){var v=shared[el.textContent.trim()];if(v)el.textContent=v;});
+ });
+ document.title="VISION AIgent – Вашият личен ИИ агент | Tomorrow Dynamics";
+}else{
 var s=document.createElement("script");s.src="https://translate.google.com/translate_a/element.js?cb=googleTranslateElementInit";s.async=true;document.head.appendChild(s);
+}
 })();
 
 /* Design-study lightbox */
