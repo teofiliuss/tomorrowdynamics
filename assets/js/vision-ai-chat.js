@@ -256,3 +256,17 @@
   if (img.complete && img.naturalWidth) ready();
   else img.addEventListener("load", ready, { once: true });
 })();
+
+/* Homepage card: follow the product link unless another control is used. */
+(function () {
+  "use strict";
+  var card = document.querySelector("aside#vision-ai-chat");
+  if (!card) return;
+  card.classList.add("vac-linked");
+  card.addEventListener("click", function (e) {
+    if (e.defaultPrevented || e.target.closest("a, button, input, select, textarea")) return;
+    var selection = window.getSelection && window.getSelection();
+    if (selection && String(selection).length) return;
+    window.location.href = "vision-aigent.html";
+  });
+})();
