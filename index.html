@@ -20,6 +20,7 @@
 <link rel="icon" href="assets/img/emblem-unicorn.svg" type="image/svg+xml">
 <link rel="preload" href="assets/img/marble-bg.jpg" as="image">
 <link rel="stylesheet" href="assets/css/style.css">
+<link rel="stylesheet" href="assets/css/vision-ai-chat.css">
 </head>
 <body>
 <div class="bg" aria-hidden="true">
@@ -81,7 +82,7 @@
 <div id="google_translate_element" class="notranslate" translate="no" aria-hidden="true"></div>
 
 <main>
- <section class="hero wrap">
+ <section class="hero wrap hero-with-ad">
   <div class="hero-copy">
    <p class="eyebrow">Research &middot; Concepts &middot; Partnership</p>
    <h1><span class="notranslate" translate="no">Tomorrow Dynamics</span></h1>
@@ -97,6 +98,44 @@
    <img src="assets/img/emblem-unicorn.svg" alt="The TD SkyRider emblem: a winged unicorn in gold and blue" width="420" height="430">
    <p class="hero-caption notranslate" translate="no"><span class="td">TD</span> SkyRider</p>
   </div>
+  <aside class="vac" id="vision-ai-chat" aria-labelledby="vac-title">
+   <div class="vac-top">
+    <div class="vac-visual">
+     <div class="vac-face">
+      <img src="assets/img/vision-ai-chat-face.webp" alt="VISION AIgent’s crystal face, glowing with gold, green and blue neural lines" width="600" height="720" decoding="async">
+      <canvas class="vac-canvas" aria-hidden="true"></canvas>
+     </div>
+     <button class="vac-pause" type="button" aria-label="Pause face animation" aria-pressed="false" title="Pause face animation" hidden><span aria-hidden="true">Ⅱ</span></button>
+    </div>
+    <div class="vac-intro">
+     <p class="vac-kicker">New from Tomorrow Dynamics</p>
+     <h2 id="vac-title"><span class="notranslate" translate="no">VISION AIgent</span></h2>
+     <p class="vac-lead">Your private personal AI agent, running on your own PC.</p>
+     <p class="vac-character">Warm, curious and genuinely interested in your ideas. Meet an assistant with a personality of its own.</p>
+     <p class="vac-bg notranslate" translate="no" lang="bg">ВИЖЪН AIGENT — вашият личен ИИ агент</p>
+    </div>
+   </div>
+   <ul class="vac-features">
+    <li><b>Your conversations stay yours</b><span>Chats are stored locally. Switch to an incognito chat whenever you like.</span></li>
+    <li><b>Choose your AI</b><span>Use leading cloud models — DeepSeek, Gemini and Grok — or local models.</span></li>
+    <li><b>Talk face to face</b><span>Natural voice with a lip-synced animated face, voice dictation and hands-free conversation.</span></li>
+    <li><b>Learns what you like</b><span>Memory and skills help Vision adapt to your preferences.</span></li>
+    <li><b>An AI that acts, not only chats</b><span>Reach it from your phone via Telegram. Add MCP tools and plugins for the web and YouTube.</span></li>
+    <li><b>At home in your language</b><span>44 interface languages, including right-to-left languages.</span></li>
+   </ul>
+   <div class="vac-bottom">
+    <div class="vac-pricing">
+     <p><b>Start with the free edition.</b> Try every feature for 24 hours.</p>
+     <p><b class="vac-price">Pro $9.70</b> one-time payment. Unlocks the living animated face and all future updates, for life.</p>
+    </div>
+    <div class="vac-actions">
+     <a class="btn gold vac-cta" href="mailto:teofiliuss@gmail.com?subject=VISION%20AIgent%20%E2%80%93%20early%20access">Coming soon — early access</a>
+     <!-- Future download/buy page: replace the placeholder and uncomment at launch.
+     <a class="vac-secondary" href="FUTURE_DOWNLOAD_OR_BUY_URL">Download VISION AIgent</a>
+     -->
+    </div>
+   </div>
+  </aside>
  </section>
 
  <section class="section wrap" id="skyrider">
@@ -243,5 +282,6 @@
 </div>
 
 <script src="assets/js/main.js"></script>
+<script src="assets/js/vision-ai-chat.js" defer></script>
 </body>
 </html>
