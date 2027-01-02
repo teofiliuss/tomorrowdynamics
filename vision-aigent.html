@@ -22,6 +22,7 @@
 <link rel="stylesheet" href="assets/css/style.css?v=20261231-2">
 <link rel="stylesheet" href="assets/css/vision-ai-chat.css?v=20261231-2">
 <link rel="stylesheet" href="assets/css/vision-aigent.css?v=20261231-2">
+<link rel="stylesheet" href="assets/css/vision-aigent-video.css?v=20270102-1">
 </head>
 <body>
 <div class="bg" aria-hidden="true">
@@ -106,6 +107,23 @@
    <button class="vac-pause" type="button" aria-label="Pause face animation" aria-pressed="false" title="Pause face animation" hidden><span aria-hidden="true">Ⅱ</span></button>
   </div>
  </section>
+
+ <section class="wrap va-video" id="video" aria-labelledby="va-video-title">
+  <div class="va-video-head">
+   <h2 id="va-video-title">See VISION AIgent in action</h2>
+   <div class="va-video-langs notranslate" translate="no" role="group" aria-label="Video language" hidden>
+    <button type="button" data-video-lang="en" lang="en" aria-controls="va-demo-video" aria-pressed="true">EN · English</button>
+    <button type="button" data-video-lang="ru" lang="ru" aria-controls="va-demo-video" aria-pressed="false">RU · Русский</button>
+   </div>
+  </div>
+  <figure>
+   <video id="va-demo-video" src="assets/video/vision-aigent-ad-en-v2.mp4" controls playsinline preload="metadata" width="1280" height="720" poster="assets/video/vision-aigent-ad-en-v2-poster.jpg" aria-label="VISION AIgent demonstration video in English" aria-describedby="va-video-caption">
+    <span id="va-video-fallback">Your browser does not support embedded video. </span><a id="va-video-download" href="assets/video/vision-aigent-ad-en-v2.mp4">Download the video</a>
+   </video>
+   <figcaption id="va-video-caption">Watch VISION AIgent joke, laugh and demonstrate charts, 3D visualizations and TURBO mode. English, 1 min 19 sec.</figcaption>
+  </figure>
+ </section>
+ <script src="assets/js/vision-aigent-video.js?v=20270102-1"></script>
 
  <nav class="wrap va-toc" aria-label="On this page">
  <a href="#overview" data-va="toc1">Overview</a><a href="#ai-models" data-va="toc2">AI models</a><a href="#features" data-va="toc3">Features</a><a href="#pricing" data-va="toc4">Free vs Pro</a><a href="#requirements" data-va="toc5">Requirements</a><a href="#faq" data-va="toc6">FAQ</a>
