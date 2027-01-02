@@ -1,0 +1,19 @@
+.va-video{max-width:1000px;margin-top:26px;margin-inline:auto;box-sizing:border-box;padding:26px;border:1px solid var(--line-gold);border-radius:20px;background:linear-gradient(145deg,rgba(8,17,39,.88),rgba(4,8,18,.85));box-shadow:0 0 35px rgba(40,140,255,.16)}
+.va-video-head{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:16px;margin-bottom:18px}
+.va-video h2{font-size:clamp(1.8rem,3vw,2.5rem);margin:0}
+.va-video-langs{display:flex;gap:8px}
+.va-video-langs[hidden]{display:none}
+.va-video-langs button{min-width:92px;min-height:44px;padding:8px 16px;border:1px solid var(--line);border-radius:999px;background:rgba(4,8,18,.72);color:var(--txt);font:600 .9rem var(--sans);cursor:pointer}
+.va-video-langs button:hover{border-color:var(--gold2);color:var(--gold2)}
+.va-video-langs button[aria-pressed="true"]{background:linear-gradient(180deg,#f9e0a0,#c8962e);border-color:var(--gold2);color:#1b1205}
+.va-video figure{margin:0}
+.va-video video{display:block;width:100%;height:auto;aspect-ratio:16/9;object-fit:contain;background:#000;border:1px solid var(--line);border-radius:14px}
+.va-video figcaption{margin-top:14px;color:var(--muted);font-size:.9rem;line-height:1.65;text-align:center}
+.va-video a{color:var(--gold2)}
+@media(max-width:560px){
+ .va-video{margin-top:20px;padding:16px 10px;border-radius:14px}
+ .va-video-head{flex-direction:column;text-align:center;gap:14px}
+ .va-video-langs{width:100%}
+ .va-video-langs button{flex:1;min-width:0}
+ .va-video figcaption{font-size:.8rem;padding:0 4px}
+}
